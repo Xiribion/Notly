@@ -1,0 +1,412 @@
+{
+    "quotes": [
+        {
+            "text": "El éxito es la suma de pequeños esfuerzos repetidos día tras día.",
+            "author": "Robert Collier"
+        },
+        {
+            "text": "La mejor manera de predecir el futuro es crearlo.",
+            "author": "Peter Drucker"
+        },
+        {
+            "text": "Todo lo que puedas imaginar es real.",
+            "author": "Pablo Picasso"
+        },
+        {
+            "text": "Cree en ti y llegarás más lejos.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Pequeños pasos cada día hacen grandes caminos.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La constancia transforma lo imposible en posible.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "No esperes el momento perfecto; créalo.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La disciplina vence al talento cuando el talento no se disciplina.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Aprende de ayer, vive hoy, sueña mañana.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Haz lo que puedas con lo que tienes donde estés.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "El cambio comienza fuera de tu zona de confort.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La paciencia es la compañera de la sabiduría.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Si caes siete veces, levántate ocho.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Cada error es una lección disfrazada.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La actitud lo es todo.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Menos perfección, más progreso.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "El único límite es el que te pones.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Actúa como si fuera imposible fracasar.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La gratitud convierte lo que tenemos en suficiente.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Los retos son oportunidades con trabajo por delante.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Mantén la calma y sigue adelante.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Sé el cambio que quieres ver en el mundo.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "El esfuerzo de hoy es la victoria de mañana.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Tu mente es un jardín; cultiva pensamientos positivos.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "No temas empezar de nuevo.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Trabaja en silencio y deja que el éxito haga ruido.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "El tiempo es ahora.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Lo que no te mata te hace más fuerte.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Confía en el proceso.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Cada día es una nueva oportunidad.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Tu mejor maestro es la experiencia.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Vive con propósito, no por costumbre.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Las grandes cosas empiezan con una decisión pequeña.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Enfócate en soluciones, no en problemas.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La curiosidad abre puertas.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "No te compares; compite contigo mismo.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Hazlo con pasión o no lo hagas.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "El éxito es una serie de hábitos.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Aprender es reinventarse constantemente.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "El respeto se gana con acciones, no palabras.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Toma riesgos calculados.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La resiliencia se entrena cada día.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "El silencio también comunica.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Rodéate de personas que te inspiren.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La claridad precede a la acción.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Las decisiones pequeñas definen tu destino.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "No dejes para mañana lo que te acerca a tus metas hoy.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Tu salud mental es prioridad.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Celebra los pequeños logros.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La confianza se construye con consistencia.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Progreso, no perfección.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Las ideas valen poco sin ejecución.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Simplifica y verás resultados.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La honestidad libera.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Escucha más, habla con intención.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "El miedo es un indicador, no una sentencia.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La acción reduce la ansiedad.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Sé amable sin esperar nada a cambio.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "El talento se pule con práctica.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Enfócate en lo que puedes controlar.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Acepta lo que no puedes cambiar y mejora lo que sí.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La disciplina crea libertad.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La empatía construye puentes.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Planifica y adapta.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Un buen comienzo es la mitad del trabajo.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La perseverancia vence al talento sin esfuerzo.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Agradece y sigue avanzando.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Confía en tus pasos silenciosos.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La vida es una serie de segundas oportunidades.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La humildad amplifica el aprendizaje.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Encuentra belleza en lo cotidiano.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "El éxito requiere sacrificio consciente.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Transforma la crítica en combustible.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La consistencia vence a la inspiración ocasional.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Ríe, incluso en días difíciles.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Cuida tus hábitos; ellos te crearán.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La disciplina es amor propio manifestado.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Cambia el 'no puedo' por 'voy a intentar'.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Las preguntas correctas abren mejores caminos.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "No temas pedir ayuda.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Tu historia aún no termina.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Los límites existen para ser desafiados.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Invierte en tu paz interior.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La honestidad contigo mismo es liberadora.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Aprovecha el presente; es todo lo que tienes.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "El trabajo constante crea confianza.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "El optimismo se practica cada día.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Diseña tu vida con intención.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Sé curioso hasta el último día.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La paciencia produce frutos duraderos.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "El liderazgo comienza por servir.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Rompe la inercia con un primer paso pequeño.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Las metas claras guían acciones efectivas.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Aprende a decir no para proteger tu energía.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Cambia hábitos, cambia resultados.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "El respeto comienza por respetarte a ti.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Toma responsabilidad, no excusas.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Las decisiones valientes crean nuevas realidades.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Celebra el progreso silencioso.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "La gratitud multiplica lo bueno.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Convierte los 'porqués' en 'cómo' y actúa.",
+            "author": "Anónimo"
+        },
+        {
+            "text": "Cada día es una página en blanco; escribe con intención.",
+            "author": "Anónimo"
+        }
+    ]
+}
